@@ -1,0 +1,7 @@
+{
+  "scripts": {
+    "build": "mkdir -p dist && cp -r src/* dist/",
+    "check": "test -f src/index.html && test -f src/styles.css"
+  },
+  "devDependencies": {}
+}
