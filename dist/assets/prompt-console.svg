@@ -1,0 +1,15 @@
+<svg width="760" height="520" viewBox="0 0 760 520" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="760" height="520" rx="34" fill="#081512"/>
+<rect x="34" y="34" width="692" height="452" rx="24" fill="#0D1F1B" stroke="#7DF7C6" stroke-opacity=".26"/>
+<circle cx="70" cy="70" r="7" fill="#FF6B6B"/><circle cx="94" cy="70" r="7" fill="#FFD166"/><circle cx="118" cy="70" r="7" fill="#75F0BF"/>
+<text x="58" y="128" fill="#75F0BF" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" font-weight="800">PROMPT BUILDER</text>
+<g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16">
+<text x="58" y="172" fill="#89A49A">role:</text><text x="132" y="172" fill="#F3F8F3">experienced operations manager</text>
+<text x="58" y="216" fill="#89A49A">task:</text><text x="132" y="216" fill="#F3F8F3">turn messy notes into actions</text>
+<text x="58" y="260" fill="#89A49A">rules:</text><text x="132" y="260" fill="#F3F8F3">ask if unclear, flag risks</text>
+<text x="58" y="304" fill="#89A49A">format:</text><text x="132" y="304" fill="#F3F8F3">owner • deadline • next step</text>
+</g>
+<rect x="58" y="348" width="644" height="86" rx="16" fill="#102B25" stroke="#75F0BF" stroke-opacity=".18"/>
+<text x="82" y="386" fill="#E9FF7A" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16">→ useful output beats clever wording</text>
+<text x="82" y="416" fill="#C7D7D0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15">structured prompts, real checks, reusable workflows</text>
+</svg>

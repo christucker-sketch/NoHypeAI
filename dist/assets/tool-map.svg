@@ -1,0 +1,12 @@
+<svg width="760" height="520" viewBox="0 0 760 520" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="760" height="520" rx="34" fill="#081512"/>
+<g stroke="#75F0BF" stroke-opacity=".22"><path d="M180 156L380 260 580 156M180 364L380 260 580 364M180 156v208M580 156v208" stroke-width="4"/></g>
+<circle cx="380" cy="260" r="74" fill="#102B25" stroke="#75F0BF" stroke-opacity=".5" stroke-width="3"/>
+<text x="342" y="268" fill="#E9FF7A" font-family="Inter,Arial" font-size="24" font-weight="900">YOU</text>
+<g font-family="Inter,Arial" font-size="17" font-weight="800" fill="#F3F8F3">
+<rect x="88" y="104" width="184" height="104" rx="22" fill="#0D1F1B" stroke="#75F0BF" stroke-opacity=".25"/><text x="132" y="164">Writing</text>
+<rect x="488" y="104" width="184" height="104" rx="22" fill="#0D1F1B" stroke="#75F0BF" stroke-opacity=".25"/><text x="532" y="164">Research</text>
+<rect x="88" y="312" width="184" height="104" rx="22" fill="#0D1F1B" stroke="#75F0BF" stroke-opacity=".25"/><text x="117" y="372">Automation</text>
+<rect x="488" y="312" width="184" height="104" rx="22" fill="#0D1F1B" stroke="#75F0BF" stroke-opacity=".25"/><text x="538" y="372">Analysis</text>
+</g>
+</svg>
