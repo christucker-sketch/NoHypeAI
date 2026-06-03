@@ -1,6 +1,13 @@
 name = "nohypeai"
+main = "src/worker.js"
 compatibility_date = "2025-12-01"
 
 [assets]
 directory = "./dist"
+binding = "ASSETS"
 not_found_handling = "single-page-application"
+
+[[r2_buckets]]
+binding = "DOWNLOADS"
+bucket_name = "nohypeai-downloads"
+preview_bucket_name = "nohypeai-downloads-preview"

@@ -1,7 +1,7 @@
 {
   "scripts": {
-    "build": "mkdir -p dist && cp -r src/* dist/",
-    "check": "test -f src/index.html && test -f src/styles.css"
+    "build": "rm -rf dist && mkdir -p dist && cp src/index.html src/styles.css dist/ && cp -r src/assets dist/assets",
+    "check": "test -f src/index.html && test -f src/styles.css && node --check src/worker.js"
   },
   "devDependencies": {}
 }
