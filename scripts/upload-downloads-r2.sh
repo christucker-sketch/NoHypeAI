@@ -22,7 +22,7 @@ for item in "${files[@]}"; do
     echo "Run ./scripts/package-downloads.sh first." >&2
     exit 1
   fi
-  npx wrangler r2 object put "$BUCKET/$key" --file "$local_path" --content-type "$content_type"
+  npx wrangler r2 object put "$BUCKET/$key" --file "$local_path" --content-type "$content_type" --remote
 done
 
 echo "Uploaded NoHypeAI product downloads to R2 bucket: $BUCKET"
