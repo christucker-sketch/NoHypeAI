@@ -1,0 +1,29 @@
+<svg width="900" height="620" viewBox="0 0 900 620" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+<title id="title">AI workflow dashboard illustration</title><desc id="desc">A technical dashboard showing documents, prompts, model routing and outputs.</desc>
+<rect width="900" height="620" rx="38" fill="url(#bg)"/>
+<g opacity=".55"><path d="M92 121H808M92 206H808M92 291H808M92 376H808M92 461H808" stroke="#7DF7C6" stroke-opacity=".13"/><path d="M164 72V548M310 72V548M456 72V548M602 72V548M748 72V548" stroke="#7DF7C6" stroke-opacity=".13"/></g>
+<rect x="64" y="58" width="772" height="504" rx="28" fill="#071713" stroke="#7DF7C6" stroke-opacity=".28"/>
+<rect x="96" y="94" width="226" height="378" rx="22" fill="#0E231E" stroke="#7DF7C6" stroke-opacity=".22"/>
+<rect x="352" y="94" width="196" height="378" rx="22" fill="#0B1D19" stroke="#7DF7C6" stroke-opacity=".22"/>
+<rect x="578" y="94" width="226" height="378" rx="22" fill="#0E231E" stroke="#7DF7C6" stroke-opacity=".22"/>
+<text x="120" y="134" fill="#7DF7C6" font-family="Inter,Arial" font-size="18" font-weight="800">Inputs</text>
+<text x="376" y="134" fill="#7DF7C6" font-family="Inter,Arial" font-size="18" font-weight="800">AI layer</text>
+<text x="602" y="134" fill="#7DF7C6" font-family="Inter,Arial" font-size="18" font-weight="800">Useful output</text>
+<g font-family="Inter,Arial" font-size="15" fill="#D9EDE6">
+<rect x="120" y="165" width="178" height="54" rx="14" fill="#132F29"/><text x="140" y="198">Customer email</text>
+<rect x="120" y="239" width="178" height="54" rx="14" fill="#132F29"/><text x="140" y="272">Meeting notes</text>
+<rect x="120" y="313" width="178" height="54" rx="14" fill="#132F29"/><text x="140" y="346">Spreadsheet</text>
+<rect x="120" y="387" width="178" height="54" rx="14" fill="#132F29"/><text x="140" y="420">Policy document</text>
+</g>
+<circle cx="450" cy="232" r="62" fill="#102B25" stroke="#7DF7C6" stroke-opacity=".52" stroke-width="2"/>
+<circle cx="450" cy="232" r="28" fill="#7DF7C6" fill-opacity=".18" stroke="#7DF7C6"/>
+<path d="M414 232h72M450 196v72M425 207l50 50M475 207l-50 50" stroke="#E9FF7A" stroke-opacity=".8" stroke-width="3" stroke-linecap="round"/>
+<rect x="379" y="330" width="142" height="54" rx="15" fill="#142F2A"/><text x="402" y="363" fill="#D9EDE6" font-family="Inter,Arial" font-size="15">prompt pattern</text>
+<rect x="602" y="165" width="178" height="54" rx="14" fill="#132F29"/><text x="622" y="198" fill="#D9EDE6" font-family="Inter,Arial" font-size="15">Reply draft</text>
+<rect x="602" y="239" width="178" height="54" rx="14" fill="#132F29"/><text x="622" y="272" fill="#D9EDE6" font-family="Inter,Arial" font-size="15">Action list</text>
+<rect x="602" y="313" width="178" height="54" rx="14" fill="#132F29"/><text x="622" y="346" fill="#D9EDE6" font-family="Inter,Arial" font-size="15">Summary</text>
+<rect x="602" y="387" width="178" height="54" rx="14" fill="#132F29"/><text x="622" y="420" fill="#D9EDE6" font-family="Inter,Arial" font-size="15">Checklist</text>
+<path d="M322 192C342 192 342 232 372 232M322 266C347 266 348 232 372 232M548 232C572 232 572 192 602 192M548 232C572 232 572 266 602 266M548 232C572 232 572 340 602 340" stroke="#7DF7C6" stroke-width="3" stroke-opacity=".45" stroke-linecap="round"/>
+<rect x="120" y="500" width="660" height="28" rx="14" fill="#7DF7C6" fill-opacity=".1"/><rect x="120" y="500" width="430" height="28" rx="14" fill="#7DF7C6" fill-opacity=".5"/>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="900" y2="620"><stop stop-color="#0E362D"/><stop offset=".48" stop-color="#07110F"/><stop offset="1" stop-color="#12211B"/></linearGradient></defs>
+</svg>
